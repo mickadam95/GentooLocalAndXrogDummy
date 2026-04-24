@@ -87,7 +87,7 @@ emerge -av x11-base/xorg-drivers
 ---
 
 ## 🧠 Notes
-
+* You need to leave xorg-server and xorg-drivers in your package.provided or Gentoo will continue to attempt to pull from their own repos. 
 * These dummy packages exist **only to satisfy Portage**, not to provide functionality.
 * Actual X functionality is expected to come from XLibre.
 * If Gentoo updates introduce new version constraints, you may need to update the dummy package versions accordingly.
